@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{% block title %}Sri Anantha Jewelers{% endblock %}</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header>
+<a class="brand" href="/">Sri Anantha <span>Jewelers</span></a>
+<nav>
+<a href="/">Home</a>
+<a href="/cart">Cart</a>
+<a href="/wishlist">Wishlist</a>
+<a href="/quiz">Quiz</a>
+<a href="/dashboard">Dashboard</a>
+{% if session.get('user_id') %}
+<a href="/logout">Logout</a>
+{% else %}
+<a href="/login">Login</a>
+<a href="/register">Register</a>
+{% endif %}
+</nav>
+</header>
+
+<main>
+{% block content %}{% endblock %}
+</main>
+
+<footer>
+<p>Sri Anantha Jewelers - Rajampet</p>
+</footer>
+
+</body>
+</html>

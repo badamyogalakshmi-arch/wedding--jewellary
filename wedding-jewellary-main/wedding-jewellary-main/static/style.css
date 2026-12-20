@@ -1,0 +1,21 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#fff8f0;color:#2b2b2b}
+header{background:#4a102a;color:white;padding:16px 5%;display:flex;justify-content:space-between;align-items:center}
+header a{color:white;text-decoration:none;margin-left:16px}
+.logo{font-size:24px;font-weight:bold}
+.logo span{color:#f2b705}
+main{padding:30px 5%;min-height:70vh}
+.hero{background:#fbe8d8;border-radius:16px;padding:40px;text-align:center;margin-bottom:30px}
+.hero h1{font-size:36px;color:#4a102a}
+.hero p{font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.product{background:white;border:1px solid #ead9c2;border-radius:14px;padding:18px}
+.product h3{margin:8px 0;color:#4a102a}
+.price{font-weight:bold;color:#8a5a00;font-size:18px}
+.btn{display:inline-block;background:#4a102a;color:white !important;padding:10px 16px;border:none;border-radius:8px;cursor:pointer;text-decoration:none;margin:4px 4px 4px 0}
+footer{background:#4a102a;color:white;text-align:center;padding:18px;margin-top:40px}
+@media(max-width:700px){.grid{grid-template-columns:1fr}.hero h1{font-size:26px}}
+.auth-card{max-width:420px;margin:40px auto;background:white;padding:30px;border-radius:14px;border:1px solid #ead9c2}
+.auth-card input{width:100%;padding:12px;margin:6px 0 16px;border:1px solid #ddd;border-radius:8px}
+.auth-card label{font-weight:bold}
+.auth-card .btn{width:100%;padding:12px}

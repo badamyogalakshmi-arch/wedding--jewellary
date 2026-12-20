@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block title %}Login{% endblock %}
+{% block content %}
+<section class="auth-card">
+<h2>Welcome back</h2>
+<form method="POST">
+<label>Email</label>
+<input type="email" name="email" required>
+<label>Password</label>
+<input type="password" name="password" required>
+<button class="btn" type="submit">Login</button>
+</form>
+<p>New here? <a href="/register">Create an account</a></p>
+</section>
+{% endblock %}

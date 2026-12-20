@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block title %}Wedding Jewelry Collection{% endblock %}
+{% block content %}
+
+<section class="hero">
+<p>TIMELESS SOUTH INDIAN TRADITION</p>
+<h1>Celebrate your special day with heritage jewelry.</h1>
+<p>Explore traditional designs inspired by South Indian weddings.</p>
+{% if not session.get('email') %}
+<a class="btn" href="/register">Create Account</a>
+{% endif %}
+</section>
+
+<h2>Our Bridal Collection</h2>
+
+<div class="grid">
+{% for p in products %}
+<article class="product">
+<p>{{ p.category }}</p>
+<h3>{{ p.name }}</h3>
+<p>{{ p.description }}</p>
+<p class="price">₹{{ "{:,}".format(p.price) }}</p>
+{% if session.get('email') %}
+<button class="btn">♡ Wishlist</button>
+<button class="btn">Add to Cart</button>
+{% else %}
+<p>Log in to save or add this item.</p>
+{% endif %}
+</article>
+{% endfor %}
+</div>
+
+{% endblock %}
